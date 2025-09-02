@@ -1,0 +1,16 @@
+# Java / Maven
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/.idea/
+*.iml
+
+# Node / Angular
+loan-ui/node_modules/
+frontend/node_modules/
+**/.angular/cache/
+**/dist/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.env
